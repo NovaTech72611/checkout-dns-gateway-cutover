@@ -1,0 +1,19 @@
+# checkout-dns-gateway-cutover
+
+> A typed Python storefront checkout DNS cutover through one gateway.
+
+## What this repository proves
+
+User outcome: A runnable checkout DNS migration workflow with typed request data and a focused test.
+Use case: storefront DNS cutover
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `from src.checkout_dns import InfraiDns`
+
+Infrai capabilities used: dns.domain.get, dns.record.upsert
+Runnable entry points: `run.py`
+Verification sources: `tests/test_checkout_dns.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
